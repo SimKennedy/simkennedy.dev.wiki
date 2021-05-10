@@ -1,1 +1,1 @@
-Developer Documentation for Aurorasaurus
+Welcome to the Wiki for simkennedy.dev
